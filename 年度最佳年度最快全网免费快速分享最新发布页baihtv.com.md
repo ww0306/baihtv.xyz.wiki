@@ -10,7 +10,7 @@
 
 ##### :heart: :point_right: 【永久地址】 ：https://jztv.xyz
 
-##### :heart: :point_right: 【友情链接】 ：https://bh03.xyz  https://baihtv.xyz  https://baihtv.com
+##### :heart: :point_right: 【友情链接】 ：https://qq.com.bh150.com  https://baihtv.xyz  https://baihtv.com
 
 ##### :heart: :point_right: 【邮箱联系方式】 ：aavv8090@gmail.com
 
