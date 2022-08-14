@@ -2,7 +2,7 @@
 
 ##### :heart: :point_right: 【地址一】 ：https://qq.com.bh02.xyz
 
-##### :heart: :point_right: 【地址二】 ：https://bh55.xyz
+##### :heart: :point_right: 【地址二】 ：https://jz90.xyz
 
 ##### :heart: :point_right: 【地址三】 ：https://bh666.xyz
 
