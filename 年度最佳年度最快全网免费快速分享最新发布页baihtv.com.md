@@ -8,7 +8,7 @@
 
 ##### :heart: :point_right: 【地址四】 ：https://boshitv.xyz
 
-##### :heart: :point_right: 【永久地址】 ：https://jztv.xyz
+##### :heart: :point_right: 【永久地址】 ：https://mifengtv.xyz
 
 ##### :heart: :point_right: 【友情链接】 ：https://qq.com.bh150.com  https://baihtv.xyz  https://baihtv.com
 
