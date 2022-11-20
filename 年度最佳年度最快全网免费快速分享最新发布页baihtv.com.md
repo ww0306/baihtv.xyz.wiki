@@ -4,7 +4,7 @@
 
 ##### :heart: :point_right: 【地址二】 ：https://jz90.xyz
 
-##### :heart: :point_right: 【地址三】 ：https://bh666.xyz
+##### :heart: :point_right: 【地址三】 ：https://mf60.xyz
 
 ##### :heart: :point_right: 【地址四】 ：https://boshitv.xyz
 
