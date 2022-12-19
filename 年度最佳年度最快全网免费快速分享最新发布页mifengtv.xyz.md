@@ -1,16 +1,16 @@
 ##### :sunglasses::sunglasses:最新发布地址:sunglasses::sunglasses:
 
-##### :heart: :point_right: 【地址一】 ：https://qq.com.bh02.xyz
+##### :heart: :point_right: 【地址一】 ：https://qq.com.bh115.top
 
 ##### :heart: :point_right: 【地址二】 ：https://jz90.xyz
 
 ##### :heart: :point_right: 【地址三】 ：https://mf60.xyz
 
-##### :heart: :point_right: 【地址四】 ：https://boshitv.xyz
+##### :heart: :point_right: 【地址四】 ：https://bh04.xyz
 
-##### :heart: :point_right: 【永久地址】 ：https://mifengtv.xyz
+##### :heart: :point_right: 【永久地址】 ：https://qq.com.mifeng10.top
 
-##### :heart: :point_right: 【友情链接】 👍  https://baihtv.xyz  
+##### :heart: :point_right: 【友情链接】 👍  https://mifengtv.xyz 
 
 ##### :heart: :point_right: 【邮箱联系方式】 ：niso000aa@gmail.com
 
