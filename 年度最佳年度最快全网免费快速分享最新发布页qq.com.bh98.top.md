@@ -1,12 +1,12 @@
 [##### :sunglasses::sunglasses:最新发布地址:sunglasses::sunglasses:
 
-##### :heart: :point_right: 【高速地址一】 ：https://qq.com.bhtv11.top 
+##### :heart: :point_right: 【高速地址一】 ：https://qq.com.bhtv15.top 
 
-##### :heart: :point_right: 【高速地址二】 ：https://qq.com.jztv11.top
+##### :heart: :point_right: 【高速地址二】 ：https://qq.com.jztv12.top
 
 ##### :heart: :point_right: 【地址三】 ：https://qq.com.bh905.top
 
-##### :heart: :point_right: 【找资源地址四】 ：https://bs201.top
+##### :heart: :point_right: 【找资源地址四】 ：https://bs210.top
 
 ##### :heart: :point_right: 【永久地址】 ：https://qq.com.bh98.top
 
