@@ -4,9 +4,9 @@
 
 ##### :heart: :point_right: 【高速地址二】 ：https://qq.com.bhtv20.top
 
-##### :heart: :point_right: 【找资源地址四】 ：https://bh997.top
+##### :heart: :point_right: 【找资源地址四】 ：https://bh81.xyz
 
-##### :heart: :point_right: 【永久地址】 ：https://bh710.xyz
+##### :heart: :point_right: 【永久地址】 ：https://bh71.xyz
 
 ##### :heart: :point_right: 【邮箱联系方式】 ：niso000aa@gmail.com 
 
