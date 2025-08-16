@@ -1,8 +1,8 @@
 [##### :sunglasses::sunglasses:最新发布地址:sunglasses::sunglasses:
 
-##### :heart: :point_right: 【高速地址一】 ：https://bh81.xyz
+##### :heart: :point_right: 【高速地址一】 ：https://suv88.top
 
-##### :heart: :point_right: 【永久地址】 ：https://bh71.xyz
+##### :heart: :point_right: 【永久地址】 ：https://suv99.top
 
 ##### :heart: :point_right: 【邮箱联系方式】 ：niso000aa@gmail.com 
 
